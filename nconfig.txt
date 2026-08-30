@@ -1,0 +1,34 @@
+// Neural Network Configuration File
+// Lines starting with // are comments. Blank lines are ignored.
+// Format: key = value
+
+// --- Network Architecture ---
+// A=65536 (256x256 image activations), B=25, C=10, output=5 (one-hot for digits 1-5)
+numActivationLayers = 4
+layerSizes = 65536, 25, 10, 5
+
+// --- Runtime Mode ---
+isTraining = false
+
+// --- Weight Initialization ---
+randomizeWeights = false             //false to load in saved weights
+randLowerBound = -0.1
+randUpperBound = 0.1
+
+// --- Training Parameters ---
+maxIterations = 5000
+learningRate = 0.3
+errorThreshold = 0.00015
+
+// --- Data Files ---
+numCases = 5
+inputFile = test_images.bin
+truthTableFile = training_truthtable.txt
+
+// --- Weight Save/Load ---
+saveWeights = false
+saveWeightsFile = image_network_weights
+loadWeightsFile = image_network_weights
+
+// --- Keep Alive Progress Check ---
+keepAlive = 10
